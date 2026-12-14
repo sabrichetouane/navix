@@ -11,15 +11,12 @@ window.SITE_CONFIG = {
   heroVideoMobile: "https://hmyy2d5h6m5kmdgj.public.blob.vercel-storage.com/navix-edit-v2-720.mp4",
   heroPoster: "assets/vd/navix-edit-v2.jpg",
 
-  // Firebase (Firestore) — paste your web app config from
-  // Firebase console > Project settings > Your apps > Web app.
-  // While apiKey is empty, the form falls back to opening WhatsApp.
-  firebase: {
-    apiKey: "",
-    authDomain: "",
-    projectId: "",
-    storageBucket: "",
-    messagingSenderId: "",
-    appId: ""
+  // Supabase — stores the contact form leads (table "leads", see supabase-setup.sql).
+  // Project "navix" (sabrichetouane's Org). Key = the publishable key from Settings > API Keys.
+  // It is meant to be public; the table rules only let visitors ADD a lead.
+  // While these are empty, the form falls back to opening WhatsApp.
+  supabase: {
+    url: "https://slqroovnfrqnalzmkiol.supabase.co",
+    anonKey: "sb_publishable_Xn_qES97YiEWj95haW-RnQ_b_YIx3-N"
   }
 };

@@ -4,6 +4,7 @@
 README.md
 firebase.json
 firestore.rules
+supabase-setup.sql
 .firebase
 
 # Deploy script and its logs
